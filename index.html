@@ -1149,9 +1149,12 @@
     a.addEventListener('click', function(e){
       if (!alvo) return; e.preventDefault();
       alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      var n = 0, conf = function(){ var t = alvo.getBoundingClientRect().top - bar.offsetHeight - 8;
-        if (Math.abs(t) > 30 && n++ < 6) { window.scrollBy({ top: t, behavior: 'smooth' }); setTimeout(conf, 700); } };
-      setTimeout(conf, 1200);
+      // corrige só enquanto a pessoa não mexe: tocou, rolou ou apertou tecla, a correção para na hora (antes ela puxava de volta pros bônus)
+      var n = 0, parou = false, para = function(){ parou = true; };
+      ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(ev){ window.addEventListener(ev, para, { once: true, passive: true }); });
+      var conf = function(){ if (parou) return; var t = alvo.getBoundingClientRect().top - bar.offsetHeight - 8;
+        if (Math.abs(t) > 30 && n++ < 3) { window.scrollBy({ top: t, behavior: 'auto' }); setTimeout(conf, 600); } };
+      setTimeout(conf, 900);
       try { history.replaceState(null, '', '#bonus-modulos'); } catch (er) {}
     });
   });
