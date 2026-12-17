@@ -43,9 +43,9 @@
     --glass-soft:rgba(147,157,184,0.05);
     --border:rgba(147,157,184,0.16);
     --border-soft:rgba(147,157,184,0.09);
-    --blue:#0071fc;
-    --blue-2:#00C2FF;
-    --blue-deep:#141A3D;
+    --blue:#E63946;
+    --blue-2:#FFC75F;
+    --blue-deep:#3A0D14;
     --text:#F3F4F7;
     --text-dim:#939DB8;
     --text-mute:#656A7B;
@@ -85,9 +85,9 @@
 
   /* ambient glow background */
   .glow{position:fixed; border-radius:50%; filter:blur(60px); pointer-events:none; z-index:0; opacity:0.55; will-change:auto;}
-  .glow-1{width:620px; height:620px; top:-220px; left:-160px; background:radial-gradient(circle, rgba(124,135,247,0.55), transparent 70%);}
-  .glow-2{width:560px; height:560px; top:520px; right:-220px; background:radial-gradient(circle, rgba(0,194,255,0.35), transparent 70%);}
-  .glow-3{width:640px; height:640px; bottom:-260px; left:10%; background:radial-gradient(circle, rgba(124,135,247,0.28), transparent 70%);}
+  .glow-1{width:620px; height:620px; top:-220px; left:-160px; background:radial-gradient(circle, rgba(230,57,70,0.55), transparent 70%);}
+  .glow-2{width:560px; height:560px; top:520px; right:-220px; background:radial-gradient(circle, rgba(255,199,95,0.35), transparent 70%);}
+  .glow-3{width:640px; height:640px; bottom:-260px; left:10%; background:radial-gradient(circle, rgba(230,57,70,0.28), transparent 70%);}
   section, header, footer{position:relative; z-index:1;}
 
   .eyebrow{
@@ -119,9 +119,9 @@
   .btn:active{transform:translateY(1px) scale(0.99);}
   .btn-primary{
     background:linear-gradient(90deg,var(--blue),var(--blue-2)); color:#0B0C14;
-    box-shadow:0 8px 32px rgba(124,135,247,0.35), 0 6px 60px rgba(0,194,255,0.16);
+    box-shadow:0 8px 32px rgba(230,57,70,0.35), 0 6px 60px rgba(255,199,95,0.16);
   }
-  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 12px 44px rgba(124,135,247,0.48), 0 10px 80px rgba(0,194,255,0.24); filter:brightness(1.06);}
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 12px 44px rgba(230,57,70,0.48), 0 10px 80px rgba(255,199,95,0.24); filter:brightness(1.06);}
   .btn-ghost{
     background:var(--glass); color:var(--text); border-color:var(--border);
   }
@@ -141,7 +141,7 @@
     position:absolute; left:50%; top:50%; width:100vw; overflow:hidden;
     transform:translate(-50%,-50%) rotate(-3deg);
     background:linear-gradient(90deg,var(--blue),var(--blue-2));
-    box-shadow:0 16px 44px rgba(0,113,252,0.35);
+    box-shadow:0 16px 44px rgba(230,57,70,0.35);
   }
   .hero-ribbon-track{display:flex; gap:36px; width:max-content; padding:10px 0; animation:ribbonScroll 16s linear infinite;}
   .hero-ribbon-track.paused, .modules-track.paused{animation-play-state:paused;}
@@ -236,12 +236,12 @@
     background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md);
     padding:26px 22px; transition:border-color .35s var(--ease), transform .35s var(--ease), box-shadow .35s var(--ease);
   }
-  .bento-card:hover{border-color:rgba(124,135,247,0.4); transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.35);}
+  .bento-card:hover{border-color:rgba(230,57,70,0.4); transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.35);}
   .bento-ic{
     width:42px; height:42px; border-radius:12px; margin-bottom:16px;
     display:flex; align-items:center; justify-content:center;
-    background:linear-gradient(135deg, rgba(124,135,247,0.25), rgba(0,194,255,0.12));
-    border:1px solid rgba(124,135,247,0.3); color:var(--blue-2); font-weight:800; font-size:16px;
+    background:linear-gradient(135deg, rgba(230,57,70,0.25), rgba(255,199,95,0.12));
+    border:1px solid rgba(230,57,70,0.3); color:var(--blue-2); font-weight:800; font-size:16px;
   }
   .bento-card h4{font-size:16.5px; font-weight:700; margin-bottom:8px; line-height:1.25;}
   .bento-card p{font-size:14px; color:var(--text-dim);}
@@ -263,7 +263,7 @@
   .whom-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
   @media (max-width:760px){ .whom-grid{grid-template-columns:1fr;} }
   .whom-card{border-radius:var(--radius-md); padding:24px 26px; border:1px solid var(--border);}
-  .whom-yes{background:linear-gradient(160deg, rgba(124,135,247,0.14), rgba(0,194,255,0.04));}
+  .whom-yes{background:linear-gradient(160deg, rgba(230,57,70,0.14), rgba(255,199,95,0.04));}
   .whom-no{background:var(--surface);}
   .whom-card h3{font-size:18px; margin-bottom:14px; font-weight:800;}
   .whom-card li{display:flex; gap:10px; margin-bottom:9px; font-size:14.5px; align-items:center; color:#C4CBDC; text-align:left; line-height:1.4;}
@@ -277,7 +277,7 @@
   @media (max-width:560px){ .steps{grid-template-columns:1fr;} }
   @media (min-width:901px){
     .steps::before{content:""; position:absolute; top:48px; left:0; right:0; height:1px; z-index:0;
-      background:linear-gradient(90deg, transparent, rgba(124,135,247,0.32), rgba(0,194,255,0.32), transparent);}
+      background:linear-gradient(90deg, transparent, rgba(230,57,70,0.32), rgba(255,199,95,0.32), transparent);}
     .step{position:relative; z-index:1;}
   }
   .step{
@@ -285,7 +285,7 @@
     height:100%; display:flex; flex-direction:column;
     transition:border-color .35s var(--ease), box-shadow .35s var(--ease), transform .35s var(--ease);
   }
-  .step:hover{border-color:rgba(124,135,247,0.5); box-shadow:0 0 0 1px rgba(124,135,247,0.15), 0 14px 30px rgba(0,0,0,0.3); transform:translateY(-3px);}
+  .step:hover{border-color:rgba(230,57,70,0.5); box-shadow:0 0 0 1px rgba(230,57,70,0.15), 0 14px 30px rgba(0,0,0,0.3); transform:translateY(-3px);}
   .step-num{
     width:44px; height:44px; border-radius:14px; display:flex; align-items:center; justify-content:center;
     background:linear-gradient(90deg,var(--blue),var(--blue-2)); color:#0B0C14; font-weight:800; font-size:17px;
@@ -302,7 +302,7 @@
     display:flex; flex-direction:column; height:100%;
     transition:transform .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease);
   }
-  .course-card:hover{transform:translateY(-4px); border-color:rgba(124,135,247,0.35); box-shadow:0 18px 44px rgba(0,0,0,0.35);}
+  .course-card:hover{transform:translateY(-4px); border-color:rgba(230,57,70,0.35); box-shadow:0 18px 44px rgba(0,0,0,0.35);}
   .course-tag{font-size:11.5px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#0B0C14; background:linear-gradient(90deg,var(--blue),var(--blue-2)); display:inline-block; padding:6px 12px; border-radius:999px; margin-bottom:18px; width:fit-content;}
   .course-card h3{font-size:21px; margin-bottom:10px; font-weight:800; line-height:1.2;}
   .course-card > p{font-size:14.5px; color:var(--text-dim); margin-bottom:20px;}
@@ -395,7 +395,7 @@
   /* ---------- guarantee ---------- */
   .guarantee{display:flex; gap:34px; align-items:center; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:42px; max-width:820px; margin:0 auto;}
   @media (max-width:640px){ .guarantee{flex-direction:column; text-align:center; padding:32px 26px;} }
-  .g-badge{flex:none; width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg,var(--blue),var(--blue-2)); color:#0B0C14; display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:800; text-align:center; line-height:1; box-shadow:0 10px 50px rgba(124,135,247,0.4);}
+  .g-badge{flex:none; width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg,var(--blue),var(--blue-2)); color:#0B0C14; display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:800; text-align:center; line-height:1; box-shadow:0 10px 50px rgba(230,57,70,0.4);}
   .g-badge .n{font-size:34px;}
   .g-badge .d{font-size:10.5px; margin-top:4px; text-transform:uppercase;}
   .guarantee h3{font-size:22px; margin-bottom:10px; font-weight:800;}
@@ -407,8 +407,8 @@
   @media (max-width:680px){ .price-grid{grid-template-columns:1fr;} }
   .price-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:34px 28px; display:flex; flex-direction:column; transition:transform .35s var(--ease), box-shadow .35s var(--ease);}
   .price-card:hover{transform:translateY(-4px); box-shadow:0 18px 50px rgba(0,0,0,0.4);}
-  .price-card.featured{border:1.5px solid var(--blue-2); position:relative; box-shadow:0 0 60px rgba(0,194,255,0.15);}
-  .price-card.featured::before{content:"PRIMEIRA TURMA"; position:absolute; top:-13px; left:50%; transform:translateX(-50%); background:linear-gradient(90deg,var(--blue),var(--blue-2)); color:#0B0C14; font-size:10.5px; font-weight:800; padding:5px 14px; border-radius:999px; letter-spacing:0.06em;}
+  .price-card.featured{border:1.5px solid var(--blue-2); position:relative; box-shadow:0 0 60px rgba(255,199,95,0.15);}
+  .price-card.featured::before{content:"🎄 FIM DE ANO"; position:absolute; top:-13px; left:50%; transform:translateX(-50%); background:linear-gradient(90deg,var(--blue),var(--blue-2)); color:#0B0C14; font-size:10.5px; font-weight:800; padding:5px 14px; border-radius:999px; letter-spacing:0.06em;}
   .price-old{font-size:14px; color:var(--text-mute); margin-top:14px;}
   .price-old s{color:var(--text-mute);}
   .price-card h3{font-size:19px; margin-bottom:6px; font-weight:800;}
@@ -506,7 +506,7 @@
   /* ---------- cursos simplificados ---------- */
   .courses-simple .course-card{align-items:center; padding:30px 24px;}
   .courses-simple .course-ic{width:68px; height:68px; margin:0 auto 14px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px;
-    background:linear-gradient(135deg,rgba(124,135,247,0.25),rgba(0,194,255,0.18)); border:1.5px solid var(--blue-2);}
+    background:linear-gradient(135deg,rgba(230,57,70,0.25),rgba(255,199,95,0.18)); border:1.5px solid var(--blue-2);}
   .courses-simple .course-card h3{font-size:22px; margin-top:4px;}
   .courses-simple .course-card > p{font-size:16px; color:#DCE1EC; margin-bottom:0;}
 
@@ -524,7 +524,7 @@
 
   /* ---------- pra quem é: mais visível ---------- */
   #paraquem .whom-card{padding:30px 26px; border-width:1.5px;}
-  #paraquem .whom-yes{border-color:var(--blue-2); box-shadow:0 0 40px rgba(0,194,255,0.15);}
+  #paraquem .whom-yes{border-color:var(--blue-2); box-shadow:0 0 40px rgba(255,199,95,0.15);}
   #paraquem .whom-card h3{font-size:22px; margin-bottom:18px;}
   #paraquem .whom-yes h3{color:var(--blue-2);}
   #paraquem .whom-card li{font-size:17px; font-weight:700; color:#fff; line-height:1.4; margin-bottom:14px;}
@@ -533,8 +533,8 @@
 
   /* ---------- selo celular + IA (headline) ---------- */
   .hero-ai{display:inline-flex; align-items:center; gap:8px; margin:4px auto 16px; padding:9px 16px; border-radius:999px;
-    background:linear-gradient(90deg,rgba(124,135,247,0.22),rgba(0,194,255,0.18)); border:1.5px solid var(--blue-2);
-    font-size:15px; font-weight:800; color:#fff; line-height:1.25; box-shadow:0 0 28px rgba(0,194,255,0.25);}
+    background:linear-gradient(90deg,rgba(230,57,70,0.22),rgba(255,199,95,0.18)); border:1.5px solid var(--blue-2);
+    font-size:15px; font-weight:800; color:#fff; line-height:1.25; box-shadow:0 0 28px rgba(255,199,95,0.25);}
   .hero-ai .ph{font-size:18px;}
   .hero-ai b{color:var(--blue-2);}
 
@@ -566,7 +566,7 @@
   .price-card .promo-por{font-size:15px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.05em; margin-top:6px;}
   .price-card .price-tag .val{font-size:58px;}
   .price-card .price-tag .cents{margin-left:-6px; font-size:26px; font-weight:800; background:linear-gradient(90deg,var(--blue),var(--blue-2)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-  .promo-save{display:inline-block; margin:2px auto 10px; background:rgba(0,194,255,0.14); border:1px solid var(--blue-2); color:var(--blue-2); font-size:13px; font-weight:800; padding:6px 14px; border-radius:999px;}
+  .promo-save{display:inline-block; margin:2px auto 10px; background:rgba(255,199,95,0.14); border:1px solid var(--blue-2); color:var(--blue-2); font-size:13px; font-weight:800; padding:6px 14px; border-radius:999px;}
   .promo-warn{margin-top:12px; font-size:12.5px; color:var(--text-mute);}
   #planos .cap-item p{font-size:16px; font-weight:700; color:#fff; line-height:1.4;}
   .promo-list-title{font-size:14px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:12px;}
@@ -580,17 +580,55 @@
   #bonus-modulos, #oferta{scroll-margin-top:calc(var(--bfh,40px) + 8px);}
   /* ---------- faixa Black Friday (12 h por pessoa) ---------- */
   .bfbar{position:fixed; top:0; left:0; right:0; z-index:60; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:4px 8px;
-    padding:9px 14px; background:linear-gradient(90deg,#0b0c14,#141a3d 50%,#0b0c14); border-bottom:1px solid rgba(0,194,255,0.35);
+    padding:9px 14px; background:linear-gradient(90deg,#0d3a22,#7a1020 50%,#0d3a22); border-bottom:1px solid rgba(255,199,95,0.35);
     font-size:13px; font-weight:800; letter-spacing:0.03em; color:#fff; text-align:center;}
   .bfbar .bf-tag{color:#FFB020;}
-  .bfbar .bf-t{font-variant-numeric:tabular-nums; background:#0071fc; padding:2px 8px; border-radius:6px; letter-spacing:0.06em;}
+  .bfbar .bf-t{font-variant-numeric:tabular-nums; background:var(--blue); padding:2px 8px; border-radius:6px; letter-spacing:0.06em;}
   .bfbar.fim .bf-t{display:none;}
+  /* ---------- tema de Natal / fim de ano (até 31/12/2026) ---------- */
+  .glow-2{background:radial-gradient(circle, rgba(31,157,85,0.38), transparent 70%);}
+  .bfbar{border-bottom:0;}
+  .bfbar::after{content:""; position:absolute; left:0; right:0; bottom:-7px; height:8px; pointer-events:none;
+    background:radial-gradient(circle at 50% 45%, #FFC75F 0 2.6px, transparent 3.2px) 0 0/28px 8px,
+               radial-gradient(circle at 50% 45%, #2ECC71 0 2.6px, transparent 3.2px) 9px 0/28px 8px,
+               radial-gradient(circle at 50% 45%, #FF4D5E 0 2.6px, transparent 3.2px) 18px 0/28px 8px;
+    animation:pisca 2.4s steps(2) infinite;}
+  @keyframes pisca{50%{filter:brightness(1.6) saturate(1.3);}}
+  .bfbar .bf-tag{color:#FFC75F;}
+  .bfbar .bf-t{background:#E63946;}
+  .neve{position:fixed; inset:0; z-index:0; pointer-events:none; opacity:0.55;
+    background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 120px,#fff,transparent),
+      radial-gradient(2.5px 2.5px at 160px 60px,#fff,transparent),radial-gradient(1.5px 1.5px at 230px 180px,#fff,transparent),
+      radial-gradient(2px 2px at 300px 90px,#fff,transparent);
+    background-size:320px 220px; animation:neve 14s linear infinite;}
+  .neve.n2{opacity:0.3; background-size:240px 260px; animation-duration:22s;}
+  @keyframes neve{from{background-position:0 0;} to{background-position:40px 220px;}}
+  .neve.n2{animation-name:neve2;} @keyframes neve2{from{background-position:0 0;} to{background-position:-30px 260px;}}
+  .hero-ribbon{background:linear-gradient(90deg,#E63946,#B5162B 50%,#E63946);}
+  .hero-ribbon-track span{color:#fff;}
+  .promo-banner{background:linear-gradient(90deg,#0d3a22,#B5162B); color:#fff; border:1px solid rgba(255,199,95,0.55);}
+  .promo-banner .t1{color:#FFC75F;}
+  .bmod .tag{background:linear-gradient(90deg,#FFC75F,#E63946);}
+  .btn-primary{background:linear-gradient(90deg,#2BFF88,#12C964); color:#06210F; text-shadow:none;
+    box-shadow:0 8px 32px rgba(43,255,136,0.35), 0 6px 60px rgba(18,201,100,0.18);}
+  .btn-primary:hover{box-shadow:0 12px 44px rgba(43,255,136,0.5), 0 10px 80px rgba(18,201,100,0.28);}
+  .bonus-card .free, .price-card.featured::before{color:#fff; white-space:nowrap;}
+  /* preço: verde = o que a pessoa ganha, vermelho riscado = o que ficou para trás */
+  .price-card.featured .price-tag .val, .price-card .price-tag .cents{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:#2BFF88; text-shadow:0 0 28px rgba(43,255,136,0.45);}
+  .price-card.featured .price-tag .cur{color:#2BFF88; font-weight:800;}
+  .promo-banner{background:rgba(11,12,20,0.75);}
+  .promo-banner .t2 s{color:#FF6A6A; opacity:1;}
+  .promo-banner .t2 span.nw{color:#2BFF88;}
+  .promo-save{background:rgba(43,255,136,0.12); border-color:#2BFF88; color:#2BFF88;}
+  @media (prefers-reduced-motion:reduce){.neve, .bfbar::after{animation:none;}}
 </style>
 </head>
 <body>
-<div class="bfbar" id="bfbar"><span class="bf-tag">🔥 BLACK FRIDAY</span><span>· ACESSO VITALÍCIO ·</span><span id="bfMsg">sua oferta termina em</span><span class="bf-t" id="bfT">12:00:00</span></div>
+<div class="bfbar" id="bfbar"><span class="bf-tag">🎄 OFERTA DE FIM DE ANO</span><span id="bfMsg">· até 31/12 · termina em</span><span class="bf-t" id="bfT">--</span></div>
 
 <div class="grid-bg"></div>
+<div class="neve" aria-hidden="true"></div>
+<div class="neve n2" aria-hidden="true"></div>
 <div class="glow glow-1"></div>
 <div class="glow glow-2"></div>
 <div class="glow glow-3"></div>
@@ -618,16 +656,16 @@
     <div class="hero-banner">
       <div class="hero-ribbon">
         <div class="hero-ribbon-track">
-          <span>✦ Vagas limitadas</span>
+          <span>🎄 Oferta de fim de ano</span>
           <span>✦ Método completo</span>
           <span>✦ Ganhe em dólar hoje</span>
-          <span>✦ Vagas limitadas</span>
+          <span>🎄 Oferta de fim de ano</span>
           <span>✦ Método completo</span>
           <span>✦ Ganhe em dólar hoje</span>
-          <span>✦ Vagas limitadas</span>
+          <span>🎄 Oferta de fim de ano</span>
           <span>✦ Método completo</span>
           <span>✦ Ganhe em dólar hoje</span>
-          <span>✦ Vagas limitadas</span>
+          <span>🎄 Oferta de fim de ano</span>
           <span>✦ Método completo</span>
           <span>✦ Ganhe em dólar hoje</span>
         </div>
@@ -785,7 +823,7 @@
   <div class="wrap">
     <div class="kicker"><span class="eyebrow"><span class="dot"></span> Acesso único</span></div>
     <h2 class="section-title center">Um único plano, tudo incluso</h2>
-    <p class="section-sub center">Sem versão limitada. Por um pagamento único de <span id="bfSub"><s style="color:var(--text-mute);">R$ 197</s> R$ 67 (Black Friday)</span> você entra com o método completo + todos os bônus abaixo.</p>
+    <p class="section-sub center">Sem versão limitada. Por um pagamento único de <span id="bfSub"><s style="color:var(--text-mute);">R$ 197</s> R$ 67 (Oferta de Fim de Ano)</span> você entra com o método completo + todos os bônus abaixo.</p>
 
     <h3 class="included-title">O que você vai conseguir</h3>
     <div class="capability">
@@ -829,8 +867,8 @@
 <section class="section" id="bonus-modulos">
   <div class="wrap">
     <div class="role-baixo">⬇ Role pra baixo</div>
-    <div class="kicker"><span class="eyebrow"><span class="dot"></span> 🎁 Bônus por tempo limitado</span></div>
-    <h2 class="section-title center">E de <span class="grad-text">BÔNUS</span> você ainda leva 4 módulos extras</h2>
+    <div class="kicker"><span class="eyebrow"><span class="dot"></span> 🎁 Presente de fim de ano</span></div>
+    <h2 class="section-title center">E de <span class="grad-text">PRESENTE</span> você ainda leva 4 módulos extras</h2>
     <p class="section-sub center">Eles não fazem parte do curso principal: são um presente pra quem entrar agora, <b>sem pagar nada a mais</b>: mais de R$ 240 em bônus por R$ 0,00.</p>
     <div class="bmod-grid">
       <div class="bmod reveal"><span class="tag">🎁 BÔNUS</span><img src="images/bonus-vite-city.webp" alt="Capa do módulo bônus Lucrando 10K/mês com GTA VI" loading="lazy"><div class="bmod-body"><h4>Lucrando 10K/mês com GTA VI</h4><p>Como aproveitar a onda do GTA VI e lucrar com os canais desse nicho.</p><span class="bvalor"><s>De R$ 67,00</s><b>por R$ 0,00</b></span></div></div>
@@ -838,7 +876,7 @@
       <div class="bmod reveal"><span class="tag">🎁 BÔNUS</span><img src="images/bonus-mapa-20k.webp" alt="Capa do módulo bônus Mapa dos 20K com Thumbs" loading="lazy"><div class="bmod-body"><h4>Mapa dos 20K com Thumbs</h4><p>O caminho, passo a passo, pra chegar nos 20 mil com thumbnails.</p><span class="bvalor"><s>De R$ 47,00</s><b>por R$ 0,00</b></span></div></div>
       <div class="bmod reveal"><span class="tag">🎁 BÔNUS</span><img src="images/modulo-pack-50.webp" alt="Capa do módulo bônus Pack com mais de 50 thumbnails editáveis" loading="lazy"><div class="bmod-body"><h4>Pack com +50 thumbnails editáveis</h4><p>Arquivos prontos pra estudar, adaptar e entregar mais rápido.</p><span class="bvalor"><s>De R$ 37,00</s><b>por R$ 0,00</b></span></div></div>
     </div>
-    <p class="bmod-note">⚠️ Promoção <b>por tempo limitado</b>: os bônus saem e o valor volta para R$ 197,00.</p>
+    <p class="bmod-note">🎄 Oferta <b>válida até 31/12</b>: depois disso os bônus saem e o valor volta para R$ 197,00.</p>
   </div>
 </section>
 
@@ -846,9 +884,9 @@
 <section class="section" id="oferta">
   <div class="wrap">
     <div class="kicker"><span class="eyebrow"><span class="dot"></span> Oferta</span></div>
-    <h2 class="section-title center">Black Friday: oferta por tempo limitado</h2>
+    <h2 class="section-title center">Oferta de Fim de Ano: até 31 de dezembro</h2>
     <p class="section-sub center">Um pagamento único e você já entra com o método inteiro + os 4 módulos bônus.</p>
-    <div class="promo-banner"><div class="t1">🔥 Black Friday</div><div class="t2">De <s class="nw">R$ 197,00</s> por somente <span class="nw">R$ 67,00</span></div></div>
+    <div class="promo-banner"><div class="t1">🎄 Oferta de Fim de Ano</div><div class="t2">De <s class="nw">R$ 197,00</s> por somente <span class="nw">R$ 67,00</span></div></div>
     <div class="price-grid single">
       <div class="price-card featured reveal">
         <h3>Acesso Completo</h3>
@@ -856,7 +894,7 @@
         <div class="promo-old">De <s>R$ 197,00</s></div>
         <div class="promo-por">por somente</div>
         <div class="price-tag"><span class="cur">R$</span><span class="val">67</span><span class="cents">,00</span></div>
-        <div><span class="promo-save">Você economiza R$ 130 · Black Friday</span></div>
+        <div><span class="promo-save">Você economiza R$ 130 · Fim de Ano</span></div>
         <div class="price-note">ou 12x de R$ 8,95 · depois volta para R$ 197,00</div>
         <div class="promo-list-title">Com o método você vai:</div>
         <ul>
@@ -868,7 +906,7 @@
           <li>Acesso vitalício e 7 dias de garantia</li>
         </ul>
         <a href="https://pay.levydesigner.com/?offer=TXP8WDU" class="btn btn-primary btn-block">Quero garantir por R$ 67,00 →</a>
-        <div class="promo-warn">⏳ Promoção <b>por tempo limitado</b>. Depois volta para R$ 197,00.</div>
+        <div class="promo-warn">🎄 Oferta <b>válida até 31/12</b>. Depois volta para R$ 197,00.</div>
       </div>
     </div>
     <div class="secure-row">
@@ -951,7 +989,7 @@
 <!-- ============ 14. CHAMADA FINAL ============ -->
 <section class="section final-cta">
   <div class="wrap">
-    <h2>Sua próxima thumbnail<br>pode valer em <span class="grad-text">dólar</span>.</h2>
+    <h2>Comece 2027<br>com a sua próxima thumbnail<br>pode valer em <span class="grad-text">dólar</span>.</h2>
     <p>O método está pronto. As ferramentas estão acessíveis. Falta só você decidir começar hoje.</p>
     <div class="final-cta-actions">
       <a href="https://pay.levydesigner.com/?offer=TXP8WDU" class="btn btn-primary">Quero mudar de vida com o design →</a>
@@ -1113,11 +1151,13 @@
 </script>
 
 <script>
-/* Black Friday de 12 horas POR PESSOA que NUNCA encerra: quando o relógio zera, recomeça outras 12 h.
+/* Oferta de Fim de Ano: o relógio na tela conta até 31/12/2026 23:59:59 (horário de Fortaleza), igual para todo mundo.
+   Por baixo continua o ciclo de 12 h do cookie tg_bf, que o checkout lê para cobrar R$ 67 (não remover).
+   Antigo: Black Friday de 12 horas POR PESSOA que NUNCA encerra: quando o relógio zera, recomeça outras 12 h.
    O início fica salvo (cookie tg_bf em .levydesigner.com, o mesmo que o checkout lê, + cópia no navegador)
    e é renovado a cada ciclo, então o checkout sempre vê uma oferta válida e cobra R$ 67. */
 (function(){
-  var H = 12;
+  var H = 12, PRAZO = Date.parse('2026-12-31T23:59:59-03:00');
   function ler(){ var m = document.cookie.match(/(?:^|; )tg_bf=(\d+)/); var c = m ? +m[1] : 0, l = 0;
     try { l = +localStorage.getItem('tg_bf') || 0; } catch(e){}
     var v = [c, l].filter(function(x){ return x > 1700000000 && x <= Date.now()/1000 + 60; });
@@ -1134,9 +1174,11 @@
   }
   iniciar();
   function tick(){
-    var s = Math.max(0, Math.floor((fim - Date.now())/1000));
-    if (!s) { iniciar(); s = Math.floor((fim - Date.now())/1000); }
-    T.textContent = String(Math.floor(s/3600)).padStart(2,'0') + ':' + String(Math.floor(s%3600/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0');
+    if (fim - Date.now() <= 0) iniciar();              // renova o cookie do checkout em silêncio
+    var s = Math.max(0, Math.floor((PRAZO - Date.now())/1000));
+    if (!s) { bar.classList.add('fim'); document.getElementById('bfMsg').textContent = ''; setTimeout(tick, 60000); return; }
+    var d = Math.floor(s/86400), h = Math.floor(s%86400/3600);
+    T.textContent = (d ? d + (d > 1 ? ' dias ' : ' dia ') : '') + String(h).padStart(2,'0') + ':' + String(Math.floor(s%3600/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0');
     setTimeout(tick, 1000);
   }
   tick();
